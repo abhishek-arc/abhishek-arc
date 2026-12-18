@@ -13,5 +13,5 @@
 ### Connect With Me
 
 <a href="https://linkedin.com/in/abhishekpatel-iitd">
-  <img src="https://img.shields.io/badge/-0A66C2?style=flat&logo=linkedin&logoColor=white" width="35" />
+  <img src="linkedin-svgrepo-com.svg" width="32" height="32" />
 </a>
