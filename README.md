@@ -12,6 +12,6 @@
 
 ### Connect With Me
 
-\<a href="[https://linkedin.com/in/abhishekpatel-iitd](https://linkedin.com/in/abhishekpatel-iitd)">
-&#x20; \<img src="[https://cdn.simpleicons.org/linkedin/0A66C2](https://cdn.simpleicons.org/linkedin/0A66C2)" width="30" />
-\</a>
+<a href="https://linkedin.com/in/abhishekpatel-iitd">
+  <img src="https://cdn.simpleicons.org/linkedin/0A66C2" width="30" />
+</a>
