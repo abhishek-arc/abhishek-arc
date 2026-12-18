@@ -1,7 +1,7 @@
 # Hi, I'm Abhishek! 👋
 
-🎓 Junior @ IIT Delhi | Civil Engineering
-🤖 AI/ML | LLMs | RAG | AI Agents
+🎓 Junior @ IIT Delhi |
+ AI/ML | LLMs | RAG | AI Agents 🤖
 
 ### About Me
 
